@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python -m pytest tests -v)",
-      "Read(//c/Users/kianu/.claude/projects/c--Programming-local-PDF-Document-Intelligence-Extractor-v2-PDF-Document-Intelligence-Extractor-v2/memory/**)"
-    ]
-  }
-}
